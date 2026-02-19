@@ -1,0 +1,8 @@
+# Dual Boot Proof
+I installed Ubuntu Linux alongside Windows using dual boot.
+When the laptop starts, a boot menu appears where I can choose either Windows or Ubuntu.
+Evidence included on this folder:
+- Boot menu showing Windows and Ubuntu options
+- Ubuntu desktop running after login
+- Terminal opened inside Ubuntu
+This confirms Linux is installed natively on my system, not using a virtual machine.
